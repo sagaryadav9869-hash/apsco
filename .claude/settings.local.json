@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -r \"process.env\\\\|console.log\\\\|throw new Error\" \"/Users/darshangada/Downloads/APSCO Industries/backend\" --include=\"*.js\" ! -path \"*/node_modules/*\")",
+      "Bash(curl:*)",
+      "Bash(node -e \":*)",
+      "Bash(lsof:*)",
+      "Bash(ps:*)"
+    ]
+  }
+}
